@@ -1,7 +1,5 @@
-importlib-resources
 streamlit>=1.61.1
 tensorflow>=2.16
-tensorflow-datasets>=4.9
 numpy>=2.0
 pandas>=2.2
 matplotlib>=3.9

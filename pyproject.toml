@@ -1,13 +1,12 @@
 [project]
 name = "deepfood-cnn-classifier-streamlit"
 version = "0.1.0"
-description = "Classification d'images alimentaires (Food-101) avec EfficientNetV2B0."
+description = "Classification d'images alimentaires (ImageNet) avec EfficientNetV2B0."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
     "tensorflow>=2.16",
-    "tensorflow-datasets>=4.9",
     "numpy>=2.0",
     "pandas>=2.2",
     "matplotlib>=3.9",
